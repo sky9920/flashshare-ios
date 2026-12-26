@@ -1,0 +1,3 @@
+*.patch -text
+*.entitlements text eol=lf
+*.yml text eol=lf
